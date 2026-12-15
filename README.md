@@ -1,4 +1,4 @@
-# ![Div Gandhi · @divgandhi179-pixel](profile-header.png)
+# ![Div Gandhi · @divgandhi179-pixel](profile-banner.png)
 
 I build **backend APIs, machine-learning tools, and web apps**.
 
