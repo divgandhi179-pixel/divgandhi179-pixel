@@ -1,29 +1,29 @@
-# Hi, I’m Div Gandhi 👋
+# ![Div Gandhi · @divgandhi179-pixel](profile-header.png)
 
-```text
-$ whoami
+I build **backend APIs, machine-learning tools, and web apps**.
 
-██  ███ █ █    ██  █  █  █ ██  █ █ ███
-█ █  █  █ █   █   █ █ ██ █ █ █ █ █  █
-█ █  █  █ █   █ █ ███ █ ██ █ █ ███  █
-█ █  █  █ █   █ █ █ █ █  █ █ █ █ █  █
-██  ███  █     ██ █ █ █  █ ██  █ █ ███
-
-$ cat interests.txt
-Machine learning · data analysis · web apps
-```
+## Featured projects
 
 > [!TIP]
-> **Try TradeUp**, a student marketplace for buying and selling textbooks, calculators, and other campus essentials. [Live demo](https://tradeup-5ad78.web.app) · [Source code](https://github.com/divgandhi179-pixel/Tradeup---Student-Marketplace)
+> **CryptoNerve · Crypto Market Dashboard**  
+> A team project that combines crypto market data and news sentiment in a self-hosted dashboard.  
+> [View the repository ↗](https://github.com/AaravMehta-07/CryptoNerve)
 
-## Selected projects
+- **[Student Stress Predictor](https://github.com/divgandhi179-pixel/Student_stress_predictor)**  
+  Explores factors associated with student stress and trains a model to predict stress levels.
+- **[Dental Clinic App](https://github.com/divgandhi179-pixel/Dental-project)**  
+  I added tooth-level records and editing to the interactive dental chart.
+- **[Broker Aggregator](https://github.com/divgandhi179-pixel/Broker-aggregator)**  
+  Brings portfolio views from multiple brokers into one dashboard.
 
-- [**Student Stress Predictor**](https://github.com/divgandhi179-pixel/Student_stress_predictor) · Explores factors associated with student stress and trains a model to predict stress levels.
-- [**Dental Clinic App**](https://github.com/divgandhi179-pixel/Dental-project) · I added tooth-level records and editing to the interactive dental chart.
-- [**CryptoNerve**](https://github.com/AaravMehta-07/CryptoNerve) · Team project that combines market data and news sentiment in a self-hosted dashboard.
-- [**Broker Aggregator**](https://github.com/divgandhi179-pixel/Broker-aggregator) · Brings portfolio views from multiple brokers into one dashboard.
+[Browse all repositories →](https://github.com/divgandhi179-pixel?tab=repositories)
 
 ## Technical skills
+
+`Python` `JavaScript` `FastAPI` `PostgreSQL` `PyTorch` `scikit-learn` `Docker`
+
+<details>
+<summary><strong>View full technical stack</strong></summary>
 
 **Languages & markup**  
 `Python` `C++` `JavaScript (ES6+)` `HTML5` `CSS3` `SQL`
@@ -54,4 +54,4 @@ Unit testing and integration testing.
 **Deployment & developer tools**  
 `Docker` `Docker Compose` `Git` `GitHub` `Jupyter Notebook` `Firebase Hosting` `Render`
 
-[Browse all repositories →](https://github.com/divgandhi179-pixel?tab=repositories)
+</details>
