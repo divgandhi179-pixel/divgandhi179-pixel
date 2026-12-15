@@ -19,8 +19,8 @@ Machine learning · data analysis · web apps
 ## 🧪 Selected projects
 
 - [**Student Stress Predictor**](https://github.com/divgandhi179-pixel/Student_stress_predictor) · Explores factors associated with student stress and trains a model to predict stress levels.
-- [**Big Mart Sales Prediction**](https://github.com/divgandhi179-pixel/Big-Mart-sales-prediction-system) · Estimates product sales from item and store characteristics.
-- [**Wine Quality Predictor**](https://github.com/divgandhi179-pixel/Wine_quality_predictor) · Uses a random forest to predict wine quality from physicochemical measurements.
+- [**Dental Clinic App**](https://github.com/divgandhi179-pixel/Dental-project) · I added tooth-level records and editing to the interactive dental chart.
+- [**CryptoNerve**](https://github.com/AaravMehta-07/CryptoNerve) · Team project that combines market data and news sentiment in a self-hosted dashboard.
 - [**Broker Aggregator**](https://github.com/divgandhi179-pixel/Broker-aggregator) · Brings portfolio views from multiple brokers into one dashboard.
 
 ## 🛠️ Technical skills
