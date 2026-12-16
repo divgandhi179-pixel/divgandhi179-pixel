@@ -1,57 +1,44 @@
-# ![Div Gandhi · @divgandhi179-pixel](profile-banner.png)
+# Div Gandhi
 
-I build **backend APIs, machine-learning tools, and web apps**.
+I build backend APIs, machine learning tools, and web apps.
 
 ## Featured projects
 
-> [!TIP]
-> **CryptoNerve · Crypto Market Dashboard**  
-> A team project that combines crypto market data and news sentiment in a self-hosted dashboard.  
-> [View the repository ↗](https://github.com/AaravMehta-07/CryptoNerve)
+- **[CryptoNerve](https://github.com/AaravMehta-07/CryptoNerve)** — Team project that combines crypto market data and news sentiment in a self-hosted dashboard.
+- **[Student Stress Predictor](https://github.com/divgandhi179-pixel/Student_stress_predictor)** — Analyzes factors associated with student stress and uses them to train a model that predicts stress levels.
+- **[Dental Clinic App](https://github.com/divgandhi179-pixel/Dental-project)** — I added per-tooth records and editing to the interactive dental chart.
+- **[Broker Aggregator](https://github.com/divgandhi179-pixel/Broker-aggregator)** — Combines portfolio views from multiple brokers in one dashboard.
 
-- **[Student Stress Predictor](https://github.com/divgandhi179-pixel/Student_stress_predictor)**  
-  Explores factors associated with student stress and trains a model to predict stress levels.
-- **[Dental Clinic App](https://github.com/divgandhi179-pixel/Dental-project)**  
-  I added tooth-level records and editing to the interactive dental chart.
-- **[Broker Aggregator](https://github.com/divgandhi179-pixel/Broker-aggregator)**  
-  Brings portfolio views from multiple brokers into one dashboard.
-
-[Browse all repositories →](https://github.com/divgandhi179-pixel?tab=repositories)
+[Browse all repositories](https://github.com/divgandhi179-pixel?tab=repositories)
 
 ## Technical skills
 
-`Python` `JavaScript` `FastAPI` `PostgreSQL` `PyTorch` `scikit-learn` `Docker`
+### Languages and frontend
 
-<details>
-<summary><strong>View full technical stack</strong></summary>
+Python, C++, JavaScript (ES6+), SQL, HTML5, CSS3, GSAP, JavaScript ES modules, responsive design, and glassmorphism.
 
-**Languages & markup**  
-`Python` `C++` `JavaScript (ES6+)` `HTML5` `CSS3` `SQL`
+### Backend and databases
 
-**Machine learning**  
-`scikit-learn` `TensorFlow` `Keras` `XGBoost` `LightGBM` `Prophet` `AutoGluon` `SHAP` `Optuna` `SMOTE`  
-Logistic regression, SVM, KNN, random forests, LSTMs, and weighted ensembles.
+FastAPI, Flask, REST APIs, PostgreSQL, SQLAlchemy, Pydantic, Firebase Firestore, Firebase Auth, JWT authentication, and server-side validation.
 
-**NLP & LLMs**  
-`Hugging Face Transformers` `PyTorch` `FinBERT` `Mistral 7B (GGUF)` `llama-cpp-python`
+### Machine learning
 
-**Data & visualization**  
-`pandas` `NumPy` `Matplotlib` `Seaborn` `Plotly` `Streamlit`  
-Data ingestion from Binance, Reddit via PRAW, NewsAPI, and Etherscan.
+scikit-learn, TensorFlow, Keras, XGBoost, LightGBM, Prophet, AutoGluon, SHAP, Optuna, and SMOTE.
 
-**Backend, databases & authentication**  
-`FastAPI` `Flask` `PostgreSQL` `SQLAlchemy` `Pydantic` `Firebase Firestore` `Firebase Auth`  
-REST APIs, JWT authentication, and server-side validation.
+**Methods** include logistic regression, support vector machines (SVMs), k-nearest neighbors (KNN), random forests, LSTMs, and weighted ensembles.
 
-**Frontend development**  
-`GSAP`  
-Responsive design, JavaScript ES modules, and glassmorphism.
+### NLP and large language models
 
-**Testing**  
-`pytest` `HTTPX`  
-Unit testing and integration testing.
+Hugging Face Transformers, PyTorch, FinBERT, Mistral 7B (GGUF), and `llama-cpp-python`.
 
-**Deployment & developer tools**  
-`Docker` `Docker Compose` `Git` `GitHub` `Jupyter Notebook` `Firebase Hosting` `Render`
+### Data and visualization
 
-</details>
+pandas, NumPy, Matplotlib, Seaborn, Plotly, and Streamlit. Data ingestion from Binance, Reddit via PRAW, NewsAPI, and Etherscan.
+
+### Testing
+
+pytest, HTTPX, unit testing, and integration testing.
+
+### Deployment and developer tools
+
+Docker, Docker Compose, Git, GitHub, Jupyter Notebook, Firebase Hosting, and Render.
